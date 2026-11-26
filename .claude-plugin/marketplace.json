@@ -1,0 +1,17 @@
+{
+  "name": "ktq-skills",
+  "owner": {
+    "name": "quockhuongtrann"
+  },
+  "metadata": {
+    "description": "Personal collection of Claude Code skills"
+  },
+  "plugins": [
+    {
+      "name": "ktq-skills",
+      "source": "./",
+      "description": "Personal collection of Claude Code skills",
+      "version": "0.1.0"
+    }
+  ]
+}
