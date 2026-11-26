@@ -1,17 +1,17 @@
-# ktq-skills
+# lilcat-skills
 
 Personal Claude Code plugin that bundles my skills.
 
 ## Install (Claude Code)
 
 ```
-/plugin marketplace add quockhuongtrann/ktq-skills
-/plugin install ktq-skills@ktq-skills
+/plugin marketplace add quockhuongtrann/lilcat-skills
+/plugin install lilcat-skills@lilcat-skills
 ```
 
 The repo is private, so git on the machine must be logged in to GitHub.
 
-Pull new skills later with `/plugin marketplace update ktq-skills`.
+Pull new skills later with `/plugin marketplace update lilcat-skills`.
 
 ## Add a skill
 

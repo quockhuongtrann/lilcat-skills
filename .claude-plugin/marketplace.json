@@ -1,5 +1,5 @@
 {
-  "name": "ktq-skills",
+  "name": "lilcat-skills",
   "owner": {
     "name": "quockhuongtrann"
   },
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "ktq-skills",
+      "name": "lilcat-skills",
       "source": "./",
       "description": "Personal collection of Claude Code skills",
       "version": "0.1.0"
