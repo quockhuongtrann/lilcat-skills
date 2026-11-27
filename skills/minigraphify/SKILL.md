@@ -24,14 +24,19 @@ inheritance, doc-to-code links): the graph already resolved them across files.
 minigraphify --help
 ```
 
-If it is missing, install it once from the local checkout (it is not on PyPI):
+If it is missing, install it once from GitHub (it is not on PyPI):
 
 ```sh
-uv tool install --editable D:/minigraphify
+uv tool install git+https://github.com/quockhuongtrann/minigraphify
 ```
 
-If that path does not exist, ask the user where their minigraph checkout is.
-Do not install anything else.
+Upgrade to the latest `main` later with
+`uv tool install --force git+https://github.com/quockhuongtrann/minigraphify`.
+
+The repo is private, so git on the machine must be logged in to GitHub. If the
+install fails with an authentication or "repository not found" error, tell the
+user to run `gh auth login` (or `gh auth setup-git`) and retry; do not try other
+sources. Do not install anything else.
 
 ## 2. Build (or refresh) the graph
 
