@@ -27,7 +27,7 @@ minigraphify --help
 If it is missing, install it once from the local checkout (it is not on PyPI):
 
 ```sh
-uv tool install --editable D:/minigraph
+uv tool install --editable D:/minigraphify
 ```
 
 If that path does not exist, ask the user where their minigraph checkout is.
