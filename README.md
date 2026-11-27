@@ -24,3 +24,4 @@ Pull new skills later with `/plugin marketplace update lilcat-skills`.
 | Skill | Source | License |
 |---|---|---|
 | `diagram-design` | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (trimmed) | MIT, see `skills/diagram-design/LICENSE` |
+| `minigraphify` | Own project, local checkout at `D:/minigraph` (install the CLI with `uv tool install --editable D:/minigraph`) | MIT |
